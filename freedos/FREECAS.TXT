@@ -1,0 +1,38 @@
+FreeCAS Base 1.0 - Free Compute Architectural System
+====================================================
+
+You are running the FreeCAS base: FreeDOS 1.4 with the FreeCAS boot
+configuration.
+
+WHAT IS HERE
+------------
+  C:\FREECAS\           FreeCAS system directory
+  C:\FREECAS\README.TXT this file
+  C:\FREECAS\LICENSE.TXT GNU GPL version 2
+  C:\FREEDOS\           FreeDOS binaries and utilities
+
+WHAT IS NOT HERE
+----------------
+  The FreeCAS userland (shell, desktop, SDK) is a separate project under a
+  different license. It is not part of this base and is not installed here.
+
+  If it is installed, this file lives at C:\FREECAS\BIN\FREECAS.EXE and the
+  boot script launches it automatically.
+
+  Get it from:
+  https://github.com/discovore/FreeCAS-Software
+
+LICENSES
+--------
+  This base, including its scripts and configuration, is GPL-2.0-only.
+  FreeDOS, its kernel, FreeCOM, and the utilities are GPLv2 by the FreeDOS
+  project and its contributors.
+
+  FreeDOS is a separate project. Canyon Lake Labs is not affiliated with or
+  endorsed by the FreeDOS project.
+
+  Full text: C:\FREECAS\LICENSE.TXT
+  Source:    https://github.com/discovore/FreeCAS
+  FreeDOS:   https://www.freedos.org/
+
+TYPE HELP FOR FREEDOS COMMANDS.

@@ -1,0 +1,7 @@
+# DOS-facing files check out as CRLF; everything else as LF.
+* text=auto eol=lf
+freedos/** text eol=crlf
+
+*.png binary
+*.img binary
+*.zip binary

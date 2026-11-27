@@ -1,0 +1,18 @@
+# Build output
+build/
+vendor/
+*.img
+*.zip
+*.iso
+*.vmdk
+
+# Editors and OS
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Secrets
+.env
+*.pem
+*.key
