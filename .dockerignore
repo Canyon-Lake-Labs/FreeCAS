@@ -1,0 +1,6 @@
+.git
+build/cache/
+vendor/
+*.zip
+*.img
+!build/freecas-base.img

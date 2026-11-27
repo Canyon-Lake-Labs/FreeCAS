@@ -30,6 +30,7 @@ carry CLL-2.0. One repo cannot lawfully hold both under one license.
 | `freedos/FREECAS.TXT` | Readme copied into the image as `C:\FREECAS\README.TXT` |
 | `scripts/fetch-freedos.sh` | Fetches and pins the FreeDOS kernel and FreeCOM sources |
 | `scripts/mkimage.sh` | Builds `build/freecas-base.img` from the official FreeDOS 1.4 Lite image |
+| `vm/` | Container that boots the image in QEMU and serves the console over noVNC |
 | `docs/` | Architecture, building, trademarks, screenshot |
 
 ## Build
@@ -77,6 +78,17 @@ script will launch it.
 The base stays GPLv2 either way. The payload keeps its own license. Shipping the
 two together is aggregation, not a combined work, as long as the userland is a
 separate program.
+
+## Run as a VM container
+
+```sh
+make vm        # builds build/freecas-base.img, then the freecas-vm container
+docker run -d --name freecas --restart unless-stopped \
+  -p 127.0.0.1:6080:6080 freecas-vm:1.0
+```
+
+Open <http://127.0.0.1:6080/>. QEMU boots the image and noVNC serves the console.
+See [`vm/README.md`](vm/README.md).
 
 ## License
 
