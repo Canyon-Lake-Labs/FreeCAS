@@ -1,0 +1,25 @@
+# Build output
+build/
+dos/build/
+*.o
+*.a
+*.exe
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local secrets
+cloudflared.yml
+.env
+*.pem
+*.key
+
+# Editors and OS
+.DS_Store
+*.swp
+.idea/
+.vscode/
