@@ -90,6 +90,12 @@ docker run -d --name freecas --restart unless-stopped \
 Open <http://127.0.0.1:6080/>. QEMU boots the image and noVNC serves the console.
 See [`vm/README.md`](vm/README.md).
 
+## Historical: UniCAS
+
+UniCAS 1.0, the predecessor of FreeCAS, is preserved on the **`old` branch** of
+this repository. That branch is a separate work licensed under the Canyon Lake
+Labs License 2.0 (CLL-2.0). It is not GPLv2, and it is not part of this base.
+
 ## License
 
 - Original scripts, configuration, and documentation in this repository:

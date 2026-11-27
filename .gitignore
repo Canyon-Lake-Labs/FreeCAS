@@ -16,3 +16,7 @@ vendor/
 .env
 *.pem
 *.key
+
+# Python (the old branch)
+__pycache__/
+*.py[cod]
