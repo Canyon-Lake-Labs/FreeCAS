@@ -36,7 +36,7 @@ IF EXIST C:\FREECAS\BIN\FREECAS.EXE GOTO RunFreeCAS
 ECHO   The FreeCAS userland is not installed.
 ECHO.
 ECHO   Get it from:
-ECHO   github.com/discovore/FreeCAS-Software
+ECHO   github.com/Canyon-Lake-Labs/FreeCAS-Software
 ECHO.
 ECHO   See C:\FREECAS\README.TXT.
 ECHO.

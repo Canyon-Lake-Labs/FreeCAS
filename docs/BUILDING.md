@@ -43,7 +43,7 @@ Or open the image in DOSBox-X. You should see the FreeCAS Base banner and a
 
 ## Add the userland
 
-Build it in the separate [FreeCAS-Software](https://github.com/discovore/FreeCAS-Software)
+Build it in the separate [FreeCAS-Software](https://github.com/Canyon-Lake-Labs/FreeCAS-Software)
 repository, then:
 
 ```sh

@@ -9,7 +9,7 @@ reproducible image builder. It is licensed **GPLv2**.
 The FreeCAS userland — shell, desktops, SDK — lives in a separate repository
 under a different license:
 
-> **[FreeCAS-Software](https://github.com/discovore/FreeCAS-Software)** — Canyon
+> **[FreeCAS-Software](https://github.com/Canyon-Lake-Labs/FreeCAS-Software)** — Canyon
 > Lake Labs License 2.0 (CLL-2.0), source-available, not open source.
 
 Keeping them apart is deliberate. FreeDOS is GPLv2 and cannot be relicensed, so
@@ -64,7 +64,7 @@ The base looks for `C:\FREECAS\BIN\FREECAS.EXE` at boot. It does not contain tha
 binary and does not download it.
 
 To combine the two projects, build the userland from the
-[FreeCAS-Software](https://github.com/discovore/FreeCAS-Software) repo, then pass
+[FreeCAS-Software](https://github.com/Canyon-Lake-Labs/FreeCAS-Software) repo, then pass
 it in as a payload:
 
 ```sh

@@ -20,7 +20,7 @@ WHAT IS NOT HERE
   boot script launches it automatically.
 
   Get it from:
-  https://github.com/discovore/FreeCAS-Software
+  https://github.com/Canyon-Lake-Labs/FreeCAS-Software
 
 LICENSES
 --------
@@ -32,7 +32,7 @@ LICENSES
   endorsed by the FreeDOS project.
 
   Full text: C:\FREECAS\LICENSE.TXT
-  Source:    https://github.com/discovore/FreeCAS
+  Source:    https://github.com/Canyon-Lake-Labs/FreeCAS
   FreeDOS:   https://www.freedos.org/
 
 TYPE HELP FOR FREEDOS COMMANDS.

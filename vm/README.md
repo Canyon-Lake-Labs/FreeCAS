@@ -39,7 +39,7 @@ container's writable layer.
 - FreeDOS 1.4 (GPLv2)
 - the FreeCAS base configuration
 - optionally `C:\FREECAS\BIN\FREECAS.EXE` from the separate
-  [FreeCAS-Software](https://github.com/discovore/FreeCAS-Software) repository
+  [FreeCAS-Software](https://github.com/Canyon-Lake-Labs/FreeCAS-Software) repository
 
 The two parts keep their own licenses. If you publish this container image, you
 must satisfy GPLv2 for the FreeDOS parts and CLL-2.0 for the userland parts (if
