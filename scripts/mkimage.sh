@@ -73,6 +73,17 @@ MTOOLS=(-i "${IMG}@@${OFFSET}")
 
 echo "==> writing FreeCAS Boot files (partition offset $OFFSET)"
 mmd "${MTOOLS[@]}" ::/FREECAS 2>/dev/null || true
+mmd "${MTOOLS[@]}" ::/FREECAS/BIN 2>/dev/null || true
+
+# CuteMouse ships in the FreeDOS package tree, not as an installed binary.
+# The desktop needs it for mouse support.
+echo "==> installing CuteMouse"
+mcopy -o "${MTOOLS[@]}" ::/packages/base/ctmouse.zip "$CACHE/ctmouse.zip"
+rm -rf "$CACHE/ctmouse"
+mkdir -p "$CACHE/ctmouse"
+unzip -o -j -q "$CACHE/ctmouse.zip" BIN/CTMOUSE.EXE -d "$CACHE/ctmouse"
+mcopy -o "${MTOOLS[@]}" "$CACHE/ctmouse/CTMOUSE.EXE" ::/FREECAS/BIN/CTMOUSE.EXE
+
 mcopy -o "${MTOOLS[@]}" "$ROOT/freedos/FDCONFIG.SYS" ::/FDCONFIG.SYS
 mcopy -o "${MTOOLS[@]}" "$ROOT/freedos/FDAUTO.BAT"   ::/FDAUTO.BAT
 mcopy -o "${MTOOLS[@]}" "$ROOT/freedos/AUTOEXEC.BAT" ::/AUTOEXEC.BAT

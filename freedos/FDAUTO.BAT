@@ -31,6 +31,8 @@ ECHO   Copyright (c) 2026 Canyon Lake Labs.
 ECHO   This base is licensed under the GNU GPL version 2.
 ECHO.
 
+IF EXIST C:\FREECAS\BIN\CTMOUSE.EXE C:\FREECAS\BIN\CTMOUSE.EXE >NUL
+
 IF EXIST C:\FREECAS\BIN\FREECAS.EXE GOTO RunFreeCAS
 
 ECHO   The FreeCAS userland is not installed.

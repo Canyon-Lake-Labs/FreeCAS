@@ -24,6 +24,7 @@ builds images from the official FreeDOS 1.4 Lite distribution.
 | FreeCOM (`COMMAND.COM`) | <https://github.com/FDOS/freecom> | GPL-2.0 |
 | FreeDOS 1.4 Lite image | <https://www.freedos.org/download/> | GPL-2.0 for the core; per-package terms for utilities |
 | Other FreeDOS utilities | <https://github.com/FDOS> | Mostly GPL-2.0; check each repository |
+| CuteMouse (`CTMOUSE.EXE`) | FreeDOS 1.4 package tree | GPL-2.0 — extracted into the image by `scripts/mkimage.sh` |
 
 ## GPLv2 compliance when you distribute an image
 
