@@ -79,6 +79,10 @@ The base stays GPLv2 either way. The payload keeps its own license. Shipping the
 two together is aggregation, not a combined work, as long as the userland is a
 separate program.
 
+![FreeCAS Desktop running on the base](docs/freecas-desktop.png)
+
+*The FreeCAS Desktop payload (VGA mode 12h) running on this base in QEMU.*
+
 ## Run as a VM container
 
 ```sh
